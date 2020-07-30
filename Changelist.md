@@ -1,0 +1,1 @@
+As I update the website, both through bugfixes and new features, I'll track my changes. I currently don't have a concept of release versions, just rolling releases, so I'll tag the changes with the timestamp of their release.
