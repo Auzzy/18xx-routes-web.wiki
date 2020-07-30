@@ -19,5 +19,6 @@ This app was forked from my previous (and very similar) project, the 1846 Route 
 * Re-normalize tile orientations according to [Keith Thomasson's tile database](http://www.fwtwr.com/18xx/tiles/index.asp).
   * That is, the orientation his database shows is what I consider the default orientation, then rotate 60 degrees for each new orientation.
   * This only matters if you wish to bring over your data from the 1846 Route Finder. In which case, I highly encourage you to use the Migrate link in the 1846 Route Finder.
+* localStorage data is stored with the game name as the key.
 * URL path are all prefixed with /game/<name> (e.g. /game/1846).
 * Moved the About modal contents to the new home page, and fleshed the text out some more.
