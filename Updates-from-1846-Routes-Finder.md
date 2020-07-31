@@ -5,6 +5,7 @@ This app was forked from my previous (and very similar) project, the 1846 Route 
 * No longer raises BAD REQUEST after a long period of inactivity.
 * Report Issues button reliably sends the email.
 * Corrected corner case in the Mail Contract: https://github.com/Auzzy/18xx-routes/issues/32
+* At load, draw tiles and tokens only after all data has been loaded. This prevents the appearance of duplicate stations.
 
 ## Convenience
 * Tile selection modal sorts tiles first by upgrade level (i.e. yellow, green, etc), then by tile ID.
