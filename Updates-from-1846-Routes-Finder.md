@@ -6,6 +6,7 @@ This app was forked from my previous (and very similar) project, the 1846 Route 
 * Report Issues button reliably sends the email.
 * Corrected corner case in the Mail Contract: https://github.com/Auzzy/18xx-routes/issues/32
 * At load, draw tiles and tokens only after all data has been loaded. This prevents the appearance of duplicate stations.
+* When the phase changes, redraw tokens, to ensure privates are displayed or hidden as appropriate.
 
 ## Convenience
 * Tile selection modal sorts tiles first by upgrade level (i.e. yellow, green, etc), then by tile ID.
