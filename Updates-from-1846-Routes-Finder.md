@@ -13,6 +13,10 @@ This app was forked from my previous (and very similar) project, the 1846 Route 
 * Import/Export modal is sorted in lexicographic order.
 * Collapse symmetric tile orientations.
   * For example [tile 40](http://www.18xx.net/tiles/e040.htm) has only 2 distinct placements, despite 6 possible rotations. In the tile selection modal, these extra rotations are omitted. In the Import/Export modal, they're accepted but converted.
+* New validations
+  * Tile counts
+  * Home station slot is not obstructed
+  * Reserved station slot is not obstructed UNLESS it's phase 4 or the railroad has been removed.
 
 ## Technical
 * Better error handling
