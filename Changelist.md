@@ -1,5 +1,15 @@
 As I update the website, both through bugfixes and new features, I'll track my changes. I currently don't have a concept of release versions, just rolling releases, so I'll tag the changes with the date of their release. If there are multiple entries on a single day, there were separate releases on the same day.
 
+## Thursday, August 6, 2020
+### Implement train validation (routes-18xx 0.9)
+
+* Remove all train limit restrictions in the UI
+* Upgrade to routes-18xx 0.9, which implements proper train validation by game
+
+The details on train validation can be found in the [18xx-routes 0.9 release notes](https://github.com/Auzzy/18xx-routes/releases/tag/v0.9).
+
+Given that my philosophy is to allow user flexibility, it's not worth it to try to enforce train limits in the web app. The phase can easily change, and what to do with the extra trains in that case is unclear. Instead, the user can enter whatever trains they want, and their setup is validated at calculation time.
+
 ## Wednesday, August 5, 2020
 ### Increase train "limit"
 
