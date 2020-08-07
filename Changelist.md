@@ -3,7 +3,7 @@ As I update the website, both through bugfixes and new features, I'll track my c
 ## Thursday, August 6, 2020
 ### Implement train validation (routes-18xx 0.9)
 
-* Remove all train limit restrictions in the UI
+* Remove all train limit restrictions in the web app
 * Upgrade to routes-18xx 0.9, which implements proper train validation by game
 
 The details on train validation can be found in the [18xx-routes 0.9 release notes](https://github.com/Auzzy/18xx-routes/releases/tag/v0.9).
