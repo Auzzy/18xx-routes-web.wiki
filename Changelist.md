@@ -1,1 +1,25 @@
-As I update the website, both through bugfixes and new features, I'll track my changes. I currently don't have a concept of release versions, just rolling releases, so I'll tag the changes with the timestamp of their release.
+As I update the website, both through bugfixes and new features, I'll track my changes. I currently don't have a concept of release versions, just rolling releases, so I'll tag the changes with the date of their release. If there are multiple entries on a single day, there were separate releases on the same day.
+
+## Wednesday, August 5, 2020
+### Increase train "limit"
+
+* Allow railroads to have a total of 6 trains
+
+This is a temporary stopgap to ensure a legal game state can be entered. Capping trains at 4 does not account for 1846's train phase outs, which can result in a railroad temporarily having 6 trains. If they have three 2s in phase two, leaving them space to buy the first 4/6 (or 5) and trigger phase three, which phases out the 2 trains so they no longer count towards the train limit, then they buy two more 4/6 (or 5) trains.
+
+## Wednesday, August 5, 2020
+### Allow closing railroads (routes-18xx 0.8.1)
+
+* Add a section for marking a railroad closed (if the game allows it).
+
+In 1846, for the purposes of running routes, an unopened railroad has the same effect as a closed railroad (which is different from removed). However, with the addition of station capacity validation on tiles, that closing a railroad removes its station reservations becomes important. It's also just a useful bookkeeping feature.
+
+In 1889, railroads cannot close, so this is moot.
+
+## Wednesday, August 5, 2020
+### Improved loading reliability
+
+* Start loading most page elements the board image loads.
+* Overlay the entire page with a single canvas to create the loading "grayed out" effect
+
+Prior to this change, the map would sometimes fail to display locally saved tiles and tokens, and would itself be unclickable. Additionally, the railroads and privates would appear below the map, even though there was enough space to the right. As the fix implies, there was a race condition with the beginning of the map load, since the size of the elements which failed to load are based on the size of the map.
