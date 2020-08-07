@@ -17,6 +17,13 @@ In 1846, for the purposes of running routes, an unopened railroad has the same e
 In 1889, railroads cannot close, so this is moot.
 
 ## Wednesday, August 5, 2020
+### Removed railroads have a token on their home station (routes-18xx 0.8.1)
+
+* Correct regression in removed railroad handling
+
+In 1846, a few railroads may be removed if playing with fewer than 5 players. These railroads deploy a station on their home slot which acts as a normal station. routes-18xx 0.7, deployed just before the app was made public, introduced a regression where that station was not placed, which was corrected in 0.8.1.
+
+## Wednesday, August 5, 2020
 ### Improved loading reliability
 
 * Start loading most page elements the board image loads.
