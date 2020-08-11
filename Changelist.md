@@ -1,5 +1,10 @@
 As I update the website, both through bugfixes and new features, I'll track my changes. I currently don't have a concept of release versions, just rolling releases, so I'll tag the changes with the date of their release. If there are multiple entries on a single day, there were separate releases on the same day.
 
+## Monday, August 10, 2020
+### Highlight overloaded tiles
+
+When a tile has either too many stations on it, or there isn't an open slot for a home or reserved station, the tile will be highlighted red. A message explaining why will also show up in the tile selection modal. This is in addition to an error message being displayed if you try to run a route.
+
 ## Thursday, August 6, 2020
 ### Implement train validation (routes-18xx 0.9)
 
