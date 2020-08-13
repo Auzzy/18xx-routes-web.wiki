@@ -1,5 +1,12 @@
 As I update the website, both through bugfixes and new features, I'll track my changes. I currently don't have a concept of release versions, just rolling releases, so I'll tag the changes with the date of their release. If there are multiple entries on a single day, there were separate releases on the same day.
 
+## Thursday, August 13
+### Mark uneditable stations, and prevent duplicate stations on split city
+
+In the station modal, uneditable stations have a gray background. The railroad's home station is uneditable, as is an independent railroad they acquired.
+
+When adding stations to a split city via the tile selection modal, you should not be able to place a station of a railroad that's already in that city.
+
 ## Monday, August 10, 2020
 ### Highlight overloaded tiles
 
